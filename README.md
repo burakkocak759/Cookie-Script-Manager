@@ -44,7 +44,7 @@ Betiklerin belirli aralıklarla otomatik çalışması ve zamanlı görevler iç
 
 ### 🌐 **Ana Makine İzni (Host Permissions)**
 ```
-Tüm web sitelerinde cookie yönetimi ve betik çalıştırma için gereklidir. Eklenti herhangi bir web sitesinde çalışabilmelidir çünkü kullanıcılar farklı sitelerde cookie yönetimi yapmak isterler. Ayrıca API entegrasyonları için localhost ve belirli IP adreslerine erişim gereklidir. Sadece kullanıcının açıkça istediği işlemler gerçekleştirilir.
+Sadece API entegrasyonları için localhost ve belirli IP adreslerine erişim gereklidir (localhost:5005, 192.168.0.12:5005, 127.0.0.1:5005). Bu izinler cookie verilerinin API sunucularına gönderilmesi için kullanılır. Genel web sitelerine erişim için activeTab izni kullanılarak güvenlik artırılmıştır.
 ```
 
 ### 🔗 **Uzak Kod Kullanımı (Remote Code)**
